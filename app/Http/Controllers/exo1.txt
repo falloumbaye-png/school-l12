@@ -1,0 +1,5 @@
+
+1- créer un model Matiere(nom , coefficient)
+2-faire un crd de ce model
+3-faire un model evaluation (libelle, note,date)
+4-faire un traitement qui affecte une note à une étudiant
